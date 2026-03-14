@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login-Travel Website</title>
+    <style>
+        h2{
+            text-align: center;
+            font-size: 30px;
+
+            
+        }
+        body{
+           background-image: url(https://www.trawell.in/images/pics/india_best_main.jpg);
+            background-repeat: no-repeat;
+            background-size: 1800px;
+            font-family: 'Lucida Sans', Geneva, Verdana, sans-serif;
+        }
+        .login-box{
+            margin: 120px  auto;
+            width:350px;
+            height:auto;
+            padding:30px;
+            border-radius:10px;
+            background: rgba(0,0,0,0.7);
+            color: aliceblue;
+        }
+        label{
+            display: block;
+            margin-top: 15px;
+            font-size: 18px;
+        }
+        input{
+            padding: 8px;
+            border-radius: 5px;
+            width: 100%;
+            margin-top: 5px;
+        }
+        button{
+            background-color: dodgerblue;
+            width: 100%;
+            margin-top: 20px;
+            border-radius: 5px;
+            color: aliceblue;
+            font-size: 18px;
+            padding: 10px;
+            cursor: pointer;
+        }
+        p{
+            color: aliceblue;
+            text-align: center;
+        }
+       a {
+            color: aqua;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="login-box">
+        <h2>LOGIN</h2>
+        <form action="home.html">
+            <label for="name"><legend>User Name</legend></label>
+            <input type="text" id="name" placeholder="Enter your username" required>
+            <br>
+            <label for="pass"><legend>Password</legend></label>
+            <input type="password" id="pass" placeholder="Enter the password" required>
+            <br><br>
+            <button type="submit">Login</button>
+        </form>
+         <p>Don't have an account?
+        <a href="signup.html">Sign Up</a>
+    </p>
+    </div>
+</body>
+</html>
+
